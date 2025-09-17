@@ -9,6 +9,7 @@ submitButton.addEventListener("click", function(event) {
 
 //Here is my new comment
 //Another comment
+//A third caomment
 
     //using jQuery
     var third = $('#input3').val();
