@@ -8,6 +8,7 @@ submitButton.addEventListener("click", function(event) {
     var second = secondTextBox.value;
 
 //Here is my new comment
+//Another comment
 
     //using jQuery
     var third = $('#input3').val();
